@@ -1,20 +1,19 @@
 {
-    "manifest_version": 3,
-    "name": "Direct QR Reader",
-    "version": "1.0",
-    "description": "Select an area on screen to read a QR code",
-    "action": {
-        "default_title": "Read QR Code"
-    },
-    "background": {
-        "service_worker": "background.js"
-    },
-    "permissions": ["scripting", "activeTab", "tabs"],
-    "web_accessible_resources": [{
-        "resources": ["jsQR.js"],
-        "matches": ["<all_urls>"]
-    }],
-    "icons": {
-        "128": "icon128.png"
+  "manifest_version": 3,
+  "name": "Direct QR Reader",
+  "version": "1.0.1",
+  "description": "Scan QR codes directly from webpages by drawing a box. Everything runs locally in your browser.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Direct QR Reader",
+    "default_icon": {
+      "128": "icon128.png"
     }
+  },
+  "icons": {
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
 }

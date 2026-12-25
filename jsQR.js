@@ -10102,4 +10102,6 @@ function findAlignmentPattern(matrix, alignmentPatternQuads, topRight, topLeft, 
 /******/ ])["default"];
 });
 
-window.jsQR = module.exports;
+if (typeof module !== "undefined" && module.exports) {
+  globalThis.jsQR = module.exports;
+}
